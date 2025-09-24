@@ -1,0 +1,17 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Robot Framework output files
+log.html
+output.xml
+report.html
+playwright-log.txt
+results/
+browser/
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
